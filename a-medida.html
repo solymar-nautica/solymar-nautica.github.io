@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sol y Mar · A medida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=1796327606">
+</head>
+<body data-t="n3">
+<header><div class="bar">
+  <a class="brand" data-int href="index.html" aria-label="Sol y Mar"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="19" r="9" fill="#e46a48"/><path d="M4 24h32" stroke="currentColor" stroke-width="2"/><path d="M6 29q4-3 8 0t8 0 8 0 6 0" fill="none" stroke="#2f7891" stroke-width="2" stroke-linecap="round"/><path d="M10 34q4-3 8 0t8 0 6 0" fill="none" stroke="#2f7891" stroke-width="2" stroke-linecap="round" opacity=".6"/></svg>Sol y Mar</a>
+  <nav class="main" aria-label="Menú"><a data-int href="experiencias.html" data-i18n="n1">Experiencias</a><a data-int href="flota.html" data-i18n="n2">Flota</a><a data-int href="a-medida.html" data-i18n="n3" aria-current="page">A medida</a><a data-int href="equipo.html" data-i18n="n4">Equipo</a><a data-int href="info.html" data-i18n="n8">Info práctica</a><a data-int href="contacto.html" data-i18n="n5">Contacto</a></nav>
+  <div class="lang">
+    <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="langMenu" aria-label="Idioma · Language · Sprache · Langue"><span class="flag" id="langFlag"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg></span><span id="langName">Español</span><svg class="caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Idioma · Language · Sprache · Langue" hidden><li><button type="button" role="option" data-l="es" aria-selected="true"><span class="flag"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg></span><span class="ln">Español</span></button></li><li><button type="button" role="option" data-l="en" aria-selected="false"><span class="flag"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#ukc)" stroke="#c8102e" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/></svg></span><span class="ln">English</span></button></li><li><button type="button" role="option" data-l="de" aria-selected="false"><span class="flag"><svg viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#dd0000"/><rect y="2" width="5" height="1" fill="#ffce00"/></svg></span><span class="ln">Deutsch</span></button></li><li><button type="button" role="option" data-l="fr" aria-selected="false"><span class="flag"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></span><span class="ln">Français</span></button></li></ul>
+  </div>
+  <a class="btn" data-int href="reservar.html" data-i18n="n6">Reservar</a>
+</div></header>
+<main>
+<section class="phead"><div class="in"><h1 data-i18n="t0">Tu viaje a medida</h1><p class="lead" data-i18n="t1">¿Una boda, un aniversario, una comunión o un evento de empresa? Reservamos para vosotros un velero en exclusiva con patrón, comida y bebida, y preparamos todo lo que imagines. Cuéntanoslo con un mes de antelación.</p></div><svg class="wave" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18C240 0 480 36 720 18S1200 0 1440 18V36H0Z" fill="var(--bg)"/></svg></section>
+<section class="band"><div class="in"><form id="ft" class="narrow" novalidate data-kind="kT">
+  <div class="row">
+    <label class="f"><span data-i18n="t2">Ocasión</span><select name="occ"><option data-i18n="o8">Boda</option><option data-i18n="o1">Escapada o aniversario en pareja</option><option data-i18n="o2">Pedida de mano</option><option data-i18n="o9">Comunión</option><option data-i18n="o3">Cumpleaños</option><option data-i18n="o4">Reunión familiar</option><option data-i18n="o5">Celebración con amigos</option><option data-i18n="o6">Evento de empresa</option><option data-i18n="o7">Otra ocasión</option></select></label>
+    <label class="f"><span data-i18n="t3">Número de personas</span><input type="number" name="n" min="1" max="18" value="2" inputmode="numeric" required></label>
+  </div>
+  <div class="row">
+    <label class="f"><span data-i18n="t4">Desde</span><input type="date" name="from" required></label>
+    <label class="f"><span data-i18n="t5">Fecha alternativa (opcional)</span><input type="date" name="to"></label>
+    <label class="f"><span data-i18n="t6">Duración</span><select name="dur"><option data-i18n="d3">Día completo · 10:00–18:00 (desde 1.100 €)</option><option data-i18n="d2">Medio día · barco privado (350 €)</option></select></label>
+  </div>
+  <fieldset><legend data-i18n="t7">¿Qué te gustaría incluir?</legend><div class="checks"><label class="ck"><input type="checkbox" name="x1"><span data-i18n="x1">Parada para baño en una cala</span></label><label class="ck"><input type="checkbox" name="x2"><span data-i18n="x2">Paella en una cala</span></label><label class="ck"><input type="checkbox" name="x4"><span data-i18n="x4">Decoración o un detalle especial</span></label><label class="ck"><input type="checkbox" name="x5"><span data-i18n="x5">Música en directo</span></label><label class="ck"><input type="checkbox" name="x8"><span data-i18n="x8">Menú especial o tarta</span></label><label class="ck"><input type="checkbox" name="x7"><span data-i18n="x7">Fotógrafo</span></label><label class="ck"><input type="checkbox" name="x3"><span data-i18n="x3">Horas extra (para ver el atardecer)</span></label><label class="ck"><input type="checkbox" name="x6"><span data-i18n="x6">Necesidades de accesibilidad</span></label></div></fieldset>
+  <label class="f"><span data-i18n="t8">Presupuesto aproximado</span><select name="bud"><option data-i18n="p5">Prefiero que me aconsejéis</option><option data-i18n="p1">Menos de 500 €</option><option data-i18n="p2">500–1.300 €</option><option data-i18n="p3">1.300–2.400 €</option><option data-i18n="p4">Más de 2.400 €</option></select></label>
+  <label class="f"><span data-i18n="t9">Cuéntanos tu idea</span><textarea name="idea" required></textarea></label>
+  <div class="row"><label class="f"><span data-i18n="b10">Nombre y apellidos</span><input name="name" autocomplete="name" required></label><label class="f"><span data-i18n="b11">Email</span><input type="email" name="email" autocomplete="email" required></label><label class="f"><span data-i18n="b12">Teléfono / WhatsApp</span><input type="tel" name="tel" autocomplete="tel"></label></div>
+  <label class="ck"><input type="checkbox" name="ok" required><span data-i18n="b14">Acepto que Sol y Mar use estos datos para responder a mi solicitud</span></label>
+  <p class="note" style="margin:0" data-i18n="t11">Día completo de 10:00 a 18:00 desde 1.100 € por barco (sin IVA). Cada petición especial se presupuesta aparte; señal del 30 % al reservar.</p>
+  <p class="err" aria-live="polite"></p>
+  <div><button class="btn" type="submit" data-i18n="t10">Solicitar propuesta</button></div>
+</form></div></section>
+</main>
+<footer><div class="in">
+  <a class="brand" data-int href="index.html">Sol y Mar</a>
+  <p data-i18n="ft1">Vela, calma y buena compañía en el Mediterráneo.</p>
+  <p><span data-i18n="ft2">Fotografías de referencia.</span> © 2026 Sol y Mar</p>
+</div></footer>
+<div class="ov" id="ov" hidden><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dt">
+  <h3 id="dt"></h3><p id="dp" style="color:var(--mut);margin-top:10px"></p>
+  <pre id="dtxt"></pre>
+  <div class="cta"><a class="btn" id="dmail" href="#"></a><button class="btn ghost" type="button" id="dcopy"></button><button class="btn ghost" type="button" id="dclose"></button></div>
+  <p class="ad" id="dad"></p>
+</div></div>
+<script src="site.js?v=1796327606"></script>
+</body>
+</html>
